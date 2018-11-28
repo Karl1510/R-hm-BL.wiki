@@ -1,10 +1,12 @@
-Mida veebileht tutvustab või mis on selle lehe eesmärk?
-- Tutvustav veebileht
-Kes on tiimiliikmed?
-- Karl-Johannes Kalma, Vidrik Toom Tabas
-Milline on tiimisisene tööjaotus?
-- Võrdne
-Ülesanded tuleks jagada tiimiliikmete vahel võrdselt
+* Mida veebileht tutvustab või mis on selle lehe eesmärk?<br>
+Tutvustav veebileht Tallinna ja Tartu arheoloogilistest leidudest.
 
-Millised raskused esinesid? Mida õppisite?
-- Raske oli teemat valida, vähene suhtlus. Õppisime Githubi kasutama.
+* Kes on tiimiliikmed?<br>
+Karl-Johannes Kalma ja Vidrik Toom Tabas.
+
+
+* Milline on tiimisisene tööjaotus?<br>
+Võrdne, index.html on ühistööna valminud, Tallinnast tegi lehe Karl ja Tartust Vidrik.
+
+* Millised raskused esinesid? Mida õppisite?<br>
+Raske oli teemat valida ning alguses oli probleemiks ka vähene suhtlus. Lõpuks saime teema valitud ja edasi läks suhteliselt hästi. Kumbki tiimiliige polnud enne kasutanud Githubi seega õppisime kõige rohkem sellest.
